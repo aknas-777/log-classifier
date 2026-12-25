@@ -22,4 +22,4 @@ def health():
 
 @app.post("/classify")
 def classify(log: Log):
-    return [{"attack": n, "mitre": t} for p, n, t in RULES if re.search(p, log.line, re.I)]
+    return [{"attack": n, "mitre": t} for p, n, t in RULES if re.search(p, log.line, re.IGNORECASE)]
