@@ -14,7 +14,7 @@ spec:
         seccompProfile: {type: RuntimeDefault}
       containers:
         - name: app
-          image: placeholder
+          image: ghcr.io/aknas-777/log-classifier:4d81706a81d2600b08e80ec39707c8e851c3f4ab
           securityContext:
             allowPrivilegeEscalation: false
             readOnlyRootFilesystem: true
